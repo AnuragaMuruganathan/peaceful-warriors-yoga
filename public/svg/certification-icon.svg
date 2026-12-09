@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="91px" height="69px" viewBox="0 0 91 69" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 64 (93537) - https://sketch.com -->
+    <title>certification-icon</title>
+    <desc>Created with Sketch.</desc>
+    <g id="online-yoga-teacher-trainings.html" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="1440-x-900-(Macbook-Pro-15')" transform="translate(-230.000000, -5346.000000)" fill="#333232" fill-rule="nonzero">
+            <g id="200HR-YTT-Content" transform="translate(0.000000, 973.000000)">
+                <g id="ASSESSMENT,-EXAM-AND-CERTIFICATION" transform="translate(189.903226, 4334.000000)">
+                    <g id="certification-icon" transform="translate(40.000000, 39.000000)">
+                        <g id="Group">
+                            <path d="M86.4,0 L4.4,0 C2.2,0 0.4,1.8 0.4,4 L0.4,56 C0.4,58.2 2.2,60 4.4,60 L59.4,60 L59.4,57 L4.4,57 C3.8,57 3.4,56.6 3.4,56 L3.4,4 C3.4,3.4 3.8,3 4.4,3 L86.4,3 C87,3 87.4,3.4 87.4,4 L87.4,56 C87.4,56.6 87,57 86.4,57 L77.4,57 L77.4,60 L86.4,60 C88.6,60 90.4,58.2 90.4,56 L90.4,4 C90.4,1.8 88.6,0 86.4,0 Z" id="Path"></path>
+                            <path d="M78.4,46 C78.4,40.5 73.9,36 68.4,36 C62.9,36 58.4,40.5 58.4,46 C58.4,49.3 60,52.1 62.4,54 L62.4,69 L68.4,64 L74.4,69 L74.4,54 C76.8,52.1 78.4,49.3 78.4,46 Z M71.4,62.6 L70.3,61.7 L68.4,60.1 L66.5,61.7 L65.4,62.6 L65.4,55.5 C66.3,55.8 67.4,56 68.4,56 C69.4,56 70.5,55.8 71.4,55.5 L71.4,62.6 Z M68.4,53 C64.5,53 61.4,49.9 61.4,46 C61.4,42.1 64.5,39 68.4,39 C72.3,39 75.4,42.1 75.4,46 C75.4,49.9 72.3,53 68.4,53 Z" id="Shape"></path>
+                            <rect id="Rectangle" x="13.4" y="12" width="64" height="3"></rect>
+                            <rect id="Rectangle" x="13.4" y="25" width="40" height="2"></rect>
+                            <rect id="Rectangle" x="13.4" y="31" width="40" height="2"></rect>
+                            <rect id="Rectangle" x="13.4" y="37" width="34" height="2"></rect>
+                            <rect id="Rectangle" x="13.4" y="43" width="34" height="2"></rect>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

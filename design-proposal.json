@@ -1,0 +1,13 @@
+{
+  "site": "thepeacefulwarriorsyoga",
+  "industry": "yoga-school",
+  "style": { "primary": "#60 Typography-First Design", "supporting": ["#13 Contemporary Editorial"], "layout": ["#62 Asymmetric Grid Design", "#28 Bento Editorial"], "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven UI"] },
+  "fonts": ["League Gothic (TPW Font)"],
+  "palette": ["#333232", "#7BDAE0", "#C4F3F0"],
+  "hero": "full-bleed crossfading class photos with giant condensed uppercase wordmark bottom-left and a charcoal three-programme date strip pinned to the hero bottom",
+  "sections": ["wordmark hero + programme strip", "asymmetric 4px-gap programme bento", "charcoal manifesto with site line icons beside photo + video tile", "6x2 teacher portrait wall", "mint gradient testimonial switcher by name", "dates CTA with group photo", "compact charcoal footer"],
+  "motifs": ["mint highlighter bar behind key words (from original headings)", "warrior-pose line illustration", "logo ring"],
+  "components": ["ProgrammeStrip", "HighlightHeading", "PortraitWall", "NameSwitcher", "VideoModal", "TabbedCurriculum", "PriceLedger"],
+  "header": "sticky charcoal, logo left, menu right, contact pill",
+  "footer": "compact charcoal four groups + RYS badge"
+}

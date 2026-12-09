@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+# original downloads, only used by scripts/optimize-images.mjs
+assets-src
+fonts-src
+qa
+audit
+*.log
+.env*
